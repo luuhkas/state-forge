@@ -1,0 +1,60 @@
+# ----- Unity -----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vsconfig
+
+# Asset meta data — só ignorar .meta quando o asset também for ignorado
+!/[Aa]ssets/**/*.meta
+
+# ----- IDEs (Visual Studio / Rider / VS Code) -----
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ----- Builds / pacotes -----
+*.app
+*.apk
+*.aab
+*.unitypackage
+*.dmg
+*.zip
+
+# ----- Unity crash dumps -----
+mono_crash.*
+
+# ----- Backups locais de arte -----
+StateForgeUnity/Assets/Art/_backup_original/
+StateForgeUnity/Assets/Art/_backup_original.meta
+
+# ----- macOS -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ----- Vídeos (grandes demais p/ Git) -----
+*.mp4
+*.mov
+*.m4v
