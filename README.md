@@ -46,7 +46,3 @@ O jogador escolhe um avatar (que vira seu **mentor**) e percorre **4 portas/fase
 
 A documentação de requisitos completa (Termo de Abertura, requisitos RF/RNF/RP, casos de uso, diagramas e protótipos) está em:
 `Entrega/Documentação de Requisitos - State Forge.pdf`
-
-## 🎥 Vídeo da apresentação
-
-▶️ **[LINK DO VÍDEO AQUI]**
